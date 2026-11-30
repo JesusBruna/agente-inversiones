@@ -1,0 +1,174 @@
+{
+  "actualizado": "2026-11-30",
+  "broker": "Cocos Capital",
+  "perfil": "conservador-moderado",
+  "moneda_referencia": "USD MEP",
+  "posiciones": [
+    {
+      "ticker": "COCOUSDPA",
+      "nombre": "Cocos Dólares Plus (FCI renta fija USD)",
+      "tipo": "fci",
+      "cantidad": 4701.86,
+      "fci": {
+        "categoria": "rentaFija",
+        "fondo": "Cocos Dólares Plus - Clase A",
+        "moneda": "USD"
+      },
+      "bloque": "renta_fija_usd"
+    },
+    {
+      "ticker": "COCORMA",
+      "nombre": "Cocos Rendimiento (FCI renta mixta ARS)",
+      "tipo": "fci",
+      "cantidad": 358714.4,
+      "fci": {
+        "categoria": "rentaMixta",
+        "fondo": "Cocos Rendimiento - Clase A",
+        "moneda": "ARS"
+      },
+      "bloque": "pesos"
+    },
+    {
+      "ticker": "SPY",
+      "nombre": "CEDEAR S&P 500",
+      "tipo": "cedear",
+      "cantidad": 127,
+      "yahoo": "SPY",
+      "bloque": "cedear_etf"
+    },
+    {
+      "ticker": "YPFD",
+      "nombre": "YPF",
+      "tipo": "accion_ar",
+      "cantidad": 311,
+      "yahoo": "YPF",
+      "bloque": "acciones_ar"
+    },
+    {
+      "ticker": "AO27",
+      "nombre": "Bono Tesoro USD 2027 (AO27)",
+      "tipo": "bono",
+      "cantidad": 1000,
+      "simbolo_usd": "AO27D",
+      "bloque": "renta_fija_usd"
+    },
+    {
+      "ticker": "AAPL",
+      "nombre": "CEDEAR Apple",
+      "tipo": "cedear",
+      "cantidad": 29,
+      "yahoo": "AAPL",
+      "bloque": "cedear_accion"
+    },
+    {
+      "ticker": "QQQ",
+      "nombre": "CEDEAR Nasdaq 100",
+      "tipo": "cedear",
+      "cantidad": 14,
+      "yahoo": "QQQ",
+      "bloque": "cedear_etf"
+    },
+    {
+      "ticker": "TSLA",
+      "nombre": "CEDEAR Tesla",
+      "tipo": "cedear",
+      "cantidad": 13,
+      "yahoo": "TSLA",
+      "bloque": "cedear_accion"
+    },
+    {
+      "ticker": "MELI",
+      "nombre": "CEDEAR Mercado Libre",
+      "tipo": "cedear",
+      "cantidad": 23,
+      "yahoo": "MELI",
+      "bloque": "cedear_accion"
+    },
+    {
+      "ticker": "EEM",
+      "nombre": "CEDEAR MSCI Emerging Markets",
+      "tipo": "cedear",
+      "cantidad": 20,
+      "yahoo": "EEM",
+      "bloque": "cedear_etf"
+    },
+    {
+      "ticker": "VIST",
+      "nombre": "CEDEAR Vista Energy",
+      "tipo": "cedear",
+      "cantidad": 10,
+      "yahoo": "VIST",
+      "bloque": "cedear_accion"
+    },
+    {
+      "ticker": "CRYPTO",
+      "nombre": "Cocos Crypto",
+      "tipo": "manual",
+      "valor_ars": 282574.87,
+      "bloque": "cripto"
+    },
+    {
+      "ticker": "LOMA",
+      "nombre": "Loma Negra",
+      "tipo": "accion_ar",
+      "cantidad": 31,
+      "yahoo": "LOMA",
+      "bloque": "acciones_ar"
+    },
+    {
+      "ticker": "PAMP",
+      "nombre": "Pampa Energía",
+      "tipo": "accion_ar",
+      "cantidad": 20,
+      "yahoo": "PAM",
+      "bloque": "acciones_ar"
+    },
+    {
+      "ticker": "NVDA",
+      "nombre": "CEDEAR Nvidia",
+      "tipo": "cedear",
+      "cantidad": 7,
+      "yahoo": "NVDA",
+      "bloque": "cedear_accion"
+    },
+    {
+      "ticker": "UBER",
+      "nombre": "CEDEAR Uber",
+      "tipo": "cedear",
+      "cantidad": 1,
+      "yahoo": "UBER",
+      "bloque": "cedear_accion"
+    }
+  ],
+  "modelo_objetivo": {
+    "renta_fija_usd": [
+      0.35,
+      0.5
+    ],
+    "pesos": [
+      0.1,
+      0.2
+    ],
+    "cedear_etf": [
+      0.12,
+      0.2
+    ],
+    "cedear_accion": [
+      0.05,
+      0.12
+    ],
+    "acciones_ar": [
+      0.05,
+      0.1
+    ],
+    "cripto": [
+      0.0,
+      0.05
+    ]
+  },
+  "reglas": {
+    "max_posicion_individual": 0.1,
+    "alerta_caida_diaria": -0.05,
+    "alerta_caida_desde_maximo": -0.2
+  }
+}
