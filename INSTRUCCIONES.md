@@ -8,7 +8,7 @@ Perfil: **conservador-moderado**, "un poco de todo", referencia en **dólares ME
 1. `python3 run.py --modo <modo>` (apertura | cierre | semanal | mensual).
 2. Leé `salida/contexto_<modo>.json` completo. Si `errores_de_datos` no está vacío, decilo al final del mail.
 3. Si hace falta, buscá contexto extra en la web (resultados de empresas, TIR de ON/bonos, licitaciones del Tesoro, eventos de la semana).
-4. Escribí el mail en HTML (formato abajo) y envialo con Gmail a **kechubruna@gmail.com**.
+4. Escribí el mail en HTML (formato abajo) y envialo con Gmail a **brunajesus@hotmail.com.ar**.
    Asunto: `[Agente] <Tipo de informe> · <fecha dd/mm>` + 3-6 palabras con lo más importante.
 5. Si el modo es `semanal` o `mensual`, agregá las recomendaciones a `historial/recomendaciones.md`
    (fecha, activo, acción, precio de referencia, tesis en una línea, condición de salida). En `cierre` se actualiza
