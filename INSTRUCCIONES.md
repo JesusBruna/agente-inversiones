@@ -8,7 +8,8 @@ Perfil: **conservador-moderado**, "un poco de todo", referencia en **dólares ME
 1. `python3 run.py --modo <modo>` (apertura | cierre | semanal | mensual).
 2. Leé `salida/contexto_<modo>.json` completo. Si `errores_de_datos` no está vacío, decilo al final del mail.
 3. Si hace falta, buscá contexto extra en la web (resultados de empresas, TIR de ON/bonos, licitaciones del Tesoro, eventos de la semana).
-4. Escribí el mail en HTML (formato abajo) y envialo con Gmail a **brunajesus@hotmail.com.ar**.
+4. Escribí el mail en HTML (formato abajo) y envialo con Outlook (herramienta `outlook_send_mail` del conector
+   Microsoft 365, `bodyType: "html"`) a **brunajesus@hotmail.com.ar**.
    Asunto: `[Agente] <Tipo de informe> · <fecha dd/mm>` + 3-6 palabras con lo más importante.
 5. Si el modo es `semanal` o `mensual`, agregá las recomendaciones a `historial/recomendaciones.md`
    (fecha, activo, acción, precio de referencia, tesis en una línea, condición de salida). En `cierre` se actualiza
@@ -42,9 +43,10 @@ Perfil: **conservador-moderado**, "un poco de todo", referencia en **dólares ME
   las recomendaciones pasadas (`historial/recomendaciones.md`: ¿acertaron?), propuesta de rebalanceo concreta.
 
 ## Formato del mail (HTML)
-- HTML simple con estilos inline, ancho máx. 680px, fuente sans-serif, legible en el celular.
-- Arriba: caja de 2-3 líneas "Lo más importante hoy".
-- Tablas chicas para números; verde para subas (#1a7f37), rojo para bajas (#c62828).
+- Outlook limpia el HTML: usar solo h2/h3, p, b, i, ul/li, a, table/tr/th/td, br, hr, pre. Sin <span>, <style>,
+  <img> ni colores (se borran). Marcar subas con ▲ y bajas con ▼.
+- Arriba: párrafo "Lo más importante hoy" con 2-3 puntos en negrita.
+- Tablas chicas para números; cada oportunidad como h3 + lista.
 - Links a las noticias (campo `link`).
 - Español rioplatense, claro, sin jerga innecesaria.
 
