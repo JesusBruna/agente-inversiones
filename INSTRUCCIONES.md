@@ -8,12 +8,20 @@ Perfil: **conservador-moderado**, "un poco de todo", referencia en **dólares ME
 1. `python3 run.py --modo <modo>` (apertura | cierre | semanal | mensual).
 2. Leé `salida/contexto_<modo>.json` completo. Si `errores_de_datos` no está vacío, decilo al final del mail.
 3. Si hace falta, buscá contexto extra en la web (resultados de empresas, TIR de ON/bonos, licitaciones del Tesoro, eventos de la semana).
-4. Escribí el mail en HTML (formato abajo) y envialo con Gmail (herramienta `send_message`, campo `htmlBody`)
+4. **Memoria (Gmail):** las sesiones programadas NO pueden subir cambios a GitHub, así que el historial vive en los mails
+   enviados. Para `semanal` y `mensual`, antes de escribir buscá con Gmail `search_threads`
+   `subject:"[Agente]" in:sent newer_than:40d` y leé (get_thread) la sección REGISTRO de esos mails: valores de
+   cartera anteriores y recomendaciones previas (para no repetir ideas y para evaluar si acertaron).
+5. Escribí el mail en HTML (formato abajo) y envialo con Gmail (herramienta `send_message`, campo `htmlBody`)
    a **brunajesus@hotmail.com.ar**.
    Asunto: `[Agente] <Tipo de informe> · <fecha dd/mm>` + 3-6 palabras con lo más importante.
-5. Si el modo es `semanal` o `mensual`, agregá las recomendaciones a `historial/recomendaciones.md`
-   (fecha, activo, acción, precio de referencia, tesis en una línea, condición de salida). En `cierre` se actualiza
-   `historial/valor_cartera.csv` solo. Commit y push a `main` del repo.
+6. **No hagas commit ni push.** El repo es de solo lectura para las tareas programadas.
+
+## Sección REGISTRO (obligatoria al final de cada mail, en texto chico gris)
+Es la memoria del agente. Una línea por dato, formato exacto:
+- `CARTERA | dd/mm/aaaa | total_ars | total_usd | mep` (en todos los modos)
+- `RECO | dd/mm/aaaa | ticker | acción (comprar/vender/mantener/reducir) | precio ref | convicción | tesis 1 línea | descartar si` (semanal y mensual, una por oportunidad)
+- `EVAL | dd/mm/aaaa reco | ticker | precio ref → precio hoy | resultado` (mensual)
 
 ## Reglas de análisis
 - Números siempre con fuente (dato del JSON o web). Si un dato no está, decilo; no inventes.
@@ -39,8 +47,9 @@ Perfil: **conservador-moderado**, "un poco de todo", referencia en **dólares ME
 - **semanal** (domingo): resumen de la semana; diagnóstico de la cartera vs modelo; rendimiento de los FCI vs
   alternativas; **3 a 5 oportunidades** con el formato de arriba (usar `screening_cedears_adrs`, `screening_ons_usd`,
   `soberanos_usd`, `lecaps_boncaps`); agenda de la semana próxima.
-- **mensual** (día 1): evolución de la cartera (`historial/valor_cartera.csv`), revisión de cada tesis vigente y de
-  las recomendaciones pasadas (`historial/recomendaciones.md`: ¿acertaron?), propuesta de rebalanceo concreta.
+- **mensual** (día 1): evolución de la cartera (líneas CARTERA de los mails anteriores), revisión de cada tesis vigente y
+  de las recomendaciones pasadas (líneas RECO: ¿acertaron? comparar precio de referencia con el actual), propuesta de
+  rebalanceo concreta.
 
 ## Formato del mail (HTML)
 - HTML simple con estilos inline, ancho máx. 680px, fuente sans-serif, legible en el celular.
@@ -50,5 +59,6 @@ Perfil: **conservador-moderado**, "un poco de todo", referencia en **dólares ME
 - Español rioplatense, claro, sin jerga innecesaria.
 
 ## Actualizar la cartera
-Si Jesús manda una captura nueva de Cocos, actualizar `cartera.json` (cantidades y fecha `actualizado`) y hacer push.
+Si Jesús manda una captura nueva de Cocos en una sesión interactiva, actualizar `cartera.json` (cantidades y fecha
+`actualizado`) y hacer push (las sesiones interactivas sí pueden).
 El valor de "Cocos Crypto" es manual: avisar en el semanal si `actualizado` tiene más de 30 días.

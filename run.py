@@ -182,6 +182,7 @@ def main():
 
     if modo == "cierre":
         hist = RAIZ / "historial" / "valor_cartera.csv"
+        hist.parent.mkdir(exist_ok=True)
         nueva = not hist.exists()
         with hist.open("a") as fh:
             if nueva:
