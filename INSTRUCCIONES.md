@@ -23,6 +23,24 @@ Es la memoria del agente. Una línea por dato, formato exacto:
 - `RECO | dd/mm/aaaa | ticker | acción (comprar/vender/mantener/reducir) | precio ref | convicción | tesis 1 línea | descartar si` (semanal y mensual, una por oportunidad)
 - `EVAL | dd/mm/aaaa reco | ticker | precio ref → precio hoy | resultado` (mensual)
 
+## CONCLUSIÓN: QUÉ HACER (obligatoria en TODOS los informes)
+Jesús quiere una conclusión clara y accionable, basada en tu investigación. Él la analiza y decide.
+- Va en una caja destacada **arriba de todo**, antes de cualquier otro contenido, con el título
+  **"Mi conclusión: qué haría hoy"**. Se repite ampliada al final del mail.
+- Formato: lista numerada de 1 a 4 acciones concretas, en orden de prioridad. Cada acción indica:
+  **verbo + activo (ticker en Cocos) + cantidad o monto aproximado en $ y USD + precio orientativo + de dónde sale la plata**,
+  y una línea de **por qué** con el dato que lo justifica.
+  Ejemplo: "1. **Comprar** ~USD 1.000 de la ON **MGCRD** (Pampa) hasta 97,5. Sale de rescatar Cocos Dólares Plus.
+  Por qué: TIR ~8% a vencimiento contra un FCI que perdió 1,6% en el mes."
+- Si lo mejor es esperar, decilo explícitamente: "**Hoy no haría nada**", explicando por qué y qué señal
+  cambiaría esa decisión (ej.: "si YPF baja de USD X", "si el riesgo país supera 1.100").
+- Agregá también **"Qué vigilar"**: 1-3 niveles o eventos concretos que dispararían una acción.
+- Indicá el nivel de convicción de la conclusión general: Alta / Media / Baja.
+- Coherencia: la conclusión debe respetar el perfil, el modelo objetivo y las reglas; no contradecir recomendaciones
+  previas sin explicar qué cambió (consultá la memoria REGISTRO).
+- Por modo: **apertura** = qué hacer hoy en la rueda (o nada). **cierre** = qué dejar listo para mañana.
+  **semanal** = plan de la semana con montos. **mensual** = rebalanceo concreto con todas las órdenes.
+
 ## Reglas de análisis
 - Números siempre con fuente (dato del JSON o web). Si un dato no está, decilo; no inventes.
 - Comparar todo en USD MEP además de pesos. Para pesos, comparar contra inflación mensual.
@@ -53,7 +71,8 @@ Es la memoria del agente. Una línea por dato, formato exacto:
 
 ## Formato del mail (HTML)
 - HTML simple con estilos inline, ancho máx. 680px, fuente sans-serif, legible en el celular.
-- Arriba: caja de 2-3 líneas "Lo más importante hoy".
+- Arriba de todo: caja "Mi conclusión: qué haría hoy" (fondo #eef7ee, borde izquierdo verde). Después, 2-3 líneas
+  "Lo más importante hoy".
 - Tablas chicas para números; verde para subas (#1a7f37), rojo para bajas (#c62828).
 - Links a las noticias (campo `link`).
 - Español rioplatense, claro, sin jerga innecesaria.
