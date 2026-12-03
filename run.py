@@ -41,7 +41,15 @@ def precio(panel, sym):
     return p, d.get("pct_change")
 
 
-def valuar_cartera(cartera, mep, paneles):
+def precio_respaldo(p, ccl):
+    """Si BYMA no tiene precio en pesos (ej. antes de la apertura), estimarlo con el precio en USD x CCL / ratio."""
+    if not (p.get("yahoo") and p.get("ratio") and ccl):
+        return None
+    usd = datos.yahoo_historia(p["yahoo"], "5d")["meta"]["regularMarketPrice"]
+    return usd * ccl / p["ratio"]
+
+
+def valuar_cartera(cartera, mep, paneles, ccl=None):
     filas = []
     for p in cartera["posiciones"]:
         f = {"ticker": p["ticker"], "nombre": p["nombre"], "bloque": p["bloque"], "tipo": p["tipo"]}
@@ -49,11 +57,18 @@ def valuar_cartera(cartera, mep, paneles):
             if p["tipo"] in ("cedear", "accion_ar"):
                 panel = paneles["arg_cedears"] if p["tipo"] == "cedear" else paneles["arg_stocks"]
                 px, var = precio(panel, p["ticker"])
+                if not px:
+                    px = seguro(f"respaldo {p['ticker']}", precio_respaldo, p, ccl)
+                    var = None
+                    f["precio_estimado"] = True
                 f.update(precio_ars=px, var_dia=var / 100 if var is not None else None,
                          valor_ars=px * p["cantidad"] if px else None)
             elif p["tipo"] == "bono":
                 px, var = precio(paneles["arg_bonds"], p["ticker"])
                 pxd, _ = precio(paneles["arg_bonds"], p.get("simbolo_usd"))
+                if not px and pxd:
+                    px = pxd * mep
+                    f["precio_estimado"] = True
                 f.update(precio_ars_x100=px, precio_usd_x100=pxd, var_dia=var / 100 if var is not None else None,
                          valor_ars=px * p["cantidad"] / 100 if px else None)
             elif p["tipo"] == "fci":
@@ -66,6 +81,8 @@ def valuar_cartera(cartera, mep, paneles):
                 f.update(valor_ars=p["valor_ars"], nota="valor manual: actualizar desde la app de Cocos")
         except Exception as e:  # noqa: BLE001
             ERRORES.append(f"valuar {p['ticker']}: {e}")
+        if not f.get("valor_ars"):
+            ERRORES.append(f"sin precio para {p['ticker']}: el total de la cartera queda subestimado")
         filas.append(f)
     total = sum(f.get("valor_ars") or 0 for f in filas)
     for f in filas:
@@ -141,7 +158,8 @@ def main():
     ctx["macro"] = {n: tec_macro[s] for n, s in MACRO.items() if s in tec_macro}
 
     paneles = {p: seguro(p, datos.data912, p) or {} for p in ["arg_cedears", "arg_stocks", "arg_bonds", "arg_corp", "arg_notes"]}
-    ctx["cartera"] = valuar_cartera(cartera, mep, paneles)
+    ccl = (ctx["dolares"].get("contadoconliqui") or {}).get("venta")
+    ctx["cartera"] = valuar_cartera(cartera, mep, paneles, ccl)
 
     simbolos_cartera = sorted({p["yahoo"] for p in cartera["posiciones"] if p.get("yahoo")})
     tec_cartera = en_paralelo(datos.tecnico, simbolos_cartera)

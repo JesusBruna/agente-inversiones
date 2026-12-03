@@ -34,7 +34,8 @@
       "tipo": "cedear",
       "cantidad": 127,
       "yahoo": "SPY",
-      "bloque": "cedear_etf"
+      "bloque": "cedear_etf",
+      "ratio": 59.77
     },
     {
       "ticker": "YPFD",
@@ -42,7 +43,8 @@
       "tipo": "accion_ar",
       "cantidad": 311,
       "yahoo": "YPF",
-      "bloque": "acciones_ar"
+      "bloque": "acciones_ar",
+      "ratio": 9.93
     },
     {
       "ticker": "AO27",
@@ -58,7 +60,8 @@
       "tipo": "cedear",
       "cantidad": 29,
       "yahoo": "AAPL",
-      "bloque": "cedear_accion"
+      "bloque": "cedear_accion",
+      "ratio": 20
     },
     {
       "ticker": "QQQ",
@@ -66,7 +69,8 @@
       "tipo": "cedear",
       "cantidad": 14,
       "yahoo": "QQQ",
-      "bloque": "cedear_etf"
+      "bloque": "cedear_etf",
+      "ratio": 20
     },
     {
       "ticker": "TSLA",
@@ -74,7 +78,8 @@
       "tipo": "cedear",
       "cantidad": 13,
       "yahoo": "TSLA",
-      "bloque": "cedear_accion"
+      "bloque": "cedear_accion",
+      "ratio": 15
     },
     {
       "ticker": "MELI",
@@ -82,7 +87,8 @@
       "tipo": "cedear",
       "cantidad": 23,
       "yahoo": "MELI",
-      "bloque": "cedear_accion"
+      "bloque": "cedear_accion",
+      "ratio": 120
     },
     {
       "ticker": "EEM",
@@ -90,7 +96,8 @@
       "tipo": "cedear",
       "cantidad": 20,
       "yahoo": "EEM",
-      "bloque": "cedear_etf"
+      "bloque": "cedear_etf",
+      "ratio": 5
     },
     {
       "ticker": "VIST",
@@ -98,7 +105,8 @@
       "tipo": "cedear",
       "cantidad": 10,
       "yahoo": "VIST",
-      "bloque": "cedear_accion"
+      "bloque": "cedear_accion",
+      "ratio": 3
     },
     {
       "ticker": "CRYPTO",
@@ -113,7 +121,8 @@
       "tipo": "accion_ar",
       "cantidad": 31,
       "yahoo": "LOMA",
-      "bloque": "acciones_ar"
+      "bloque": "acciones_ar",
+      "ratio": 5
     },
     {
       "ticker": "PAMP",
@@ -121,7 +130,8 @@
       "tipo": "accion_ar",
       "cantidad": 20,
       "yahoo": "PAM",
-      "bloque": "acciones_ar"
+      "bloque": "acciones_ar",
+      "ratio": 25
     },
     {
       "ticker": "NVDA",
@@ -129,7 +139,8 @@
       "tipo": "cedear",
       "cantidad": 7,
       "yahoo": "NVDA",
-      "bloque": "cedear_accion"
+      "bloque": "cedear_accion",
+      "ratio": 24
     },
     {
       "ticker": "UBER",
@@ -137,7 +148,8 @@
       "tipo": "cedear",
       "cantidad": 1,
       "yahoo": "UBER",
-      "bloque": "cedear_accion"
+      "bloque": "cedear_accion",
+      "ratio": 2
     }
   ],
   "modelo_objetivo": {
