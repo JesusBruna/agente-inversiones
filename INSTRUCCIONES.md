@@ -40,6 +40,16 @@ Jesús **no sabe de finanzas** y tiene poco tiempo. Lee el mail en el celular. S
   si mejora la cartera. Proponelo en el semanal o el mensual, con montos claros.
 - Si `USD_LIBRE` está en 0 pero Jesús hizo rescates recientes, preguntale en el mail si le quedaron dólares sin invertir.
 
+## 1c. RESTRICCIÓN: Jesús compra dólar oficial
+Por la regla del BCRA para quienes compran dólar oficial (`cartera.json` → `restricciones`):
+- **CEDEARs y acciones: SIEMPRE comprarlos en PESOS.** Nunca sugerir comprarlos "en dólares" / "Dólar MEP".
+  Si la plata está en dólares, no proponer "vender dólares para comprar CEDEARs": usar los $200.000 mensuales o
+  pesos de ventas de otros CEDEARs/acciones.
+- **Nunca sugerir operaciones MEP/CCL** (comprar un bono en pesos y venderlo en dólares, o "dolarizarse por MEP").
+- Las **ON y bonos en dólares se compran con los dólares que ya tiene** (de rescates de fondos en dólares o cobros de
+  intereses). Agregá siempre: "si Cocos no te deja comprarla, avisame y lo dejamos en un fondo en dólares".
+- Para dolarizar pesos, la única vía es su compra de dólar oficial, que hace él por fuera; no la recomiendes.
+
 ## 2. PLAN VIGENTE: no contradecirse
 - El **plan** lo definen solo el informe **semanal** (domingo) y el **mensual** (día 1). Vale hasta el próximo semanal.
 - Los informes **diarios (apertura y cierre) NO cambian el plan.** Solo dicen "el plan sigue igual" y, como mucho,

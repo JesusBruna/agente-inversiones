@@ -209,5 +209,9 @@
     "max_ypf": 0.1,
     "nota_modelo": "Porcentajes sobre la plata invertible (sin contar la reserva COCORMA)."
   },
-  "aporte_mensual_ars": 200000
+  "aporte_mensual_ars": 200000,
+  "restricciones": {
+    "compra_dolar_oficial": true,
+    "nota": "Jesús compra dólar oficial: NO puede comprar CEDEARs (ni acciones) pagando en dólares ni hacer operaciones MEP/CCL (comprar en pesos y vender en dólares). CEDEARs siempre en pesos. Las ON/bonos en dólares se compran con los dólares que ya tiene; si Cocos lo bloquea, la alternativa es un fondo en dólares."
+  }
 }
