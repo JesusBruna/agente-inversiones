@@ -175,9 +175,9 @@
       "ticker": "USD_LIBRE",
       "nombre": "Dólares sin invertir en la cuenta",
       "tipo": "efectivo_usd",
-      "cantidad_usd": 820,
+      "cantidad_usd": 910,
       "bloque": "renta_fija_usd",
-      "nota": "ESTIMADO al 04/12: rescate de ~USD 910 de Cocos Dólares Plus menos ~USD 90 de BRKB y XLV. Plan: USD 500 a MGCRD y el resto a TLCUD. Confirmar con Jesús."
+      "nota": "Confirmado 04/12: rescates de USD 500 + USD 410 de Cocos Dólares Plus (BRKB y XLV se pagaron en pesos). Plan: USD 500 a MGCRD (Pampa) y USD 410 a TLCUD (Telecom)."
     }
   ],
   "modelo_objetivo": {
