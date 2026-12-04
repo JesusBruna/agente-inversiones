@@ -177,7 +177,7 @@
       "tipo": "efectivo_usd",
       "cantidad_usd": 910,
       "bloque": "renta_fija_usd",
-      "nota": "Confirmado 04/12: rescates de USD 500 + USD 410 de Cocos Dólares Plus (BRKB y XLV se pagaron en pesos). Plan: USD 500 a MGCRD (Pampa) y USD 410 a TLCUD (Telecom)."
+      "nota": "Confirmado 04/12: USD 910 de rescates. Plan: dejarlos en Cocos Dólar Money Market y usarlos en suscripciones primarias de ON en dólares cuando aparezcan."
     }
   ],
   "modelo_objetivo": {
@@ -212,6 +212,6 @@
   "aporte_mensual_ars": 200000,
   "restricciones": {
     "compra_dolar_oficial": true,
-    "nota": "Jesús compra dólar oficial: NO puede comprar CEDEARs (ni acciones) pagando en dólares ni hacer operaciones MEP/CCL (comprar en pesos y vender en dólares). CEDEARs siempre en pesos. Las ON/bonos en dólares se compran con los dólares que ya tiene; si Cocos lo bloquea, la alternativa es un fondo en dólares."
+    "nota": "Jesús compra dólar oficial todos los meses. Por la Com. A 8336 del BCRA (sep-2025) firmó una DJ de no comprar títulos valores con liquidación en moneda extranjera ni operar MEP/CCL por 90 días. Entonces: CEDEARs y acciones solo en pesos; ON/bonos en el mercado secundario con dólares NO; sí puede: suscribir ON en colocación primaria en dólares (exenta), fondos en dólares (Cocos Dólar Money Market / Dólares Plus), y ON/bonos pagando en pesos."
   }
 }

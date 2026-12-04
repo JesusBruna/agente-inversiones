@@ -40,15 +40,20 @@ Jesús **no sabe de finanzas** y tiene poco tiempo. Lee el mail en el celular. S
   si mejora la cartera. Proponelo en el semanal o el mensual, con montos claros.
 - Si `USD_LIBRE` está en 0 pero Jesús hizo rescates recientes, preguntale en el mail si le quedaron dólares sin invertir.
 
-## 1c. RESTRICCIÓN: Jesús compra dólar oficial
-Por la regla del BCRA para quienes compran dólar oficial (`cartera.json` → `restricciones`):
-- **CEDEARs y acciones: SIEMPRE comprarlos en PESOS.** Nunca sugerir comprarlos "en dólares" / "Dólar MEP".
-  Si la plata está en dólares, no proponer "vender dólares para comprar CEDEARs": usar los $200.000 mensuales o
-  pesos de ventas de otros CEDEARs/acciones.
-- **Nunca sugerir operaciones MEP/CCL** (comprar un bono en pesos y venderlo en dólares, o "dolarizarse por MEP").
-- Las **ON y bonos en dólares se compran con los dólares que ya tiene** (de rescates de fondos en dólares o cobros de
-  intereses). Agregá siempre: "si Cocos no te deja comprarla, avisame y lo dejamos en un fondo en dólares".
-- Para dolarizar pesos, la única vía es su compra de dólar oficial, que hace él por fuera; no la recomiendes.
+## 1c. RESTRICCIÓN: Jesús compra dólar oficial todos los meses
+Por la Comunicación "A" 8336 del BCRA, quien compra dólar oficial se compromete a no comprar títulos con liquidación en
+dólares ni operar MEP/CCL por 90 días. Como compra todos los meses, la restricción está siempre activa. Entonces:
+- **CEDEARs y acciones: SIEMPRE en PESOS.** Nunca "en Dólar MEP".
+- **NO recomendar comprar ON ni bonos pagando en dólares en el mercado (Mercado → buscar → comprar en Dólar MEP).**
+- **Nunca sugerir operaciones MEP/CCL** ni "dolarizarse por MEP".
+- Qué SÍ puede hacer con sus dólares:
+  1. **Suscribir ON nuevas en "colocación primaria"** (cuando una empresa sale a pedir plata; en Cocos suelen aparecer
+     como "Licitaciones"). Está exento de la restricción. En el semanal, buscá en la web licitaciones de ON en dólares
+     de empresas sólidas de los próximos días y avisale con fecha, empresa, tasa estimada y cómo anotarse.
+  2. **Fondos en dólares**: Cocos Dólar Money Market (tranquilo, casi no se mueve) o Cocos Dólares Plus (rinde más,
+     pero sube y baja con el riesgo país).
+- Con pesos (los $200.000 mensuales) puede comprar CEDEARs, acciones, y también ON/bonos **pagando en pesos**.
+- Si una recomendación puede chocar con la restricción, agregá: "si Cocos no te deja, avisame".
 
 ## 2. PLAN VIGENTE: no contradecirse
 - El **plan** lo definen solo el informe **semanal** (domingo) y el **mensual** (día 1). Vale hasta el próximo semanal.
