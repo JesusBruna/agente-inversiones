@@ -29,6 +29,17 @@ Jesús **no sabe de finanzas** y tiene poco tiempo. Lee el mail en el celular. S
 - **Como máximo 3 acciones.** Si hay más ideas, elegí las 3 más importantes.
 - Nada de números que no ayuden a decidir. Menos es más.
 
+## 1b. LA RESERVA Y EL APORTE MENSUAL
+- **Cocos Rendimiento (COCORMA) es el sueldo y el colchón para vivir de Jesús. NO es una inversión.** No lo analices,
+  no lo cuentes en el total, no lo menciones en las recomendaciones y **nunca sugieras sacar plata de ahí**.
+  El JSON ya lo excluye (`reserva_excluida_ars`). "Tu plata invertida" = todo lo demás.
+- **Jesús aporta $200.000 por mes** (`aporte_mensual_ars`). El informe **mensual** (día 1) siempre incluye el paso
+  "**Con los $200.000 de este mes, comprá…**": 1 o 2 compras concretas, priorizando lo que esté más abajo de su rango
+  en el modelo. Montos chicos: preferí canastas (SPY, XLV, EEM, etc.) o ON con lámina chica; no repartas en 5 cosas.
+- **El resto de la plata invertida sí se puede mover** (sacar del fondo en dólares, vender una acción y comprar otra)
+  si mejora la cartera. Proponelo en el semanal o el mensual, con montos claros.
+- Si `USD_LIBRE` está en 0 pero Jesús hizo rescates recientes, preguntale en el mail si le quedaron dólares sin invertir.
+
 ## 2. PLAN VIGENTE: no contradecirse
 - El **plan** lo definen solo el informe **semanal** (domingo) y el **mensual** (día 1). Vale hasta el próximo semanal.
 - Los informes **diarios (apertura y cierre) NO cambian el plan.** Solo dicen "el plan sigue igual" y, como mucho,
@@ -84,11 +95,11 @@ Memoria del agente. Formato exacto, una línea por dato:
 
 ## 6. Reglas de análisis
 - Números con fuente (JSON o web). Si falta un dato, decilo; no inventes.
-- Pensar en dólares MEP. Para pesos, comparar contra la inflación mensual.
+- Pensar en dólares MEP. Los porcentajes del modelo son sobre la plata invertida (sin la reserva).
 - Respetar `modelo_objetivo` y `reglas` de `cartera.json`. Máximo 10% por activo individual (fondos y canastas amplias
   como SPY quedan exentos).
-- Jesús trabaja en estaciones YPF/ACA: su sueldo ya depende de YPF. No sugerir que YPF pase del 8% de la cartera.
-  Si pasa por poco (menos de 1 punto), alcanza con no comprar más: no proponer ventas chicas.
+- Jesús trabaja en estaciones YPF/ACA: su sueldo ya depende de YPF. YPF no debe pasar del 10% de la plata invertida
+  (`reglas.max_ypf`). Si pasa por poco, alcanza con no comprar más: no proponer ventas chicas.
 - Prioridad para comprar: (1) préstamos en dólares a empresas sólidas (ON) para tener hasta el vencimiento,
   (2) canastas amplias y empresas defensivas que vengan subiendo con poco sube y baja, (3) oportunidades de "comprar
   barato" solo en porciones chicas.

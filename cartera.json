@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-04",
   "broker": "Cocos Capital",
   "perfil": "conservador-moderado",
   "moneda_referencia": "USD MEP",
@@ -8,7 +8,7 @@
       "ticker": "COCOUSDPA",
       "nombre": "Cocos Dólares Plus (FCI renta fija USD)",
       "tipo": "fci",
-      "cantidad": 4701.86,
+      "cantidad": 3830.61,
       "fci": {
         "categoria": "rentaFija",
         "fondo": "Cocos Dólares Plus - Clase A",
@@ -20,13 +20,15 @@
       "ticker": "COCORMA",
       "nombre": "Cocos Rendimiento (FCI renta mixta ARS)",
       "tipo": "fci",
-      "cantidad": 358714.4,
+      "cantidad": 419852.8,
       "fci": {
         "categoria": "rentaMixta",
         "fondo": "Cocos Rendimiento - Clase A",
         "moneda": "ARS"
       },
-      "bloque": "pesos"
+      "bloque": "reserva",
+      "excluir": true,
+      "nota": "Sueldo y colchón para vivir de Jesús. NO es inversión: no analizar, no sugerir tocarlo, no contar en el total."
     },
     {
       "ticker": "SPY",
@@ -112,7 +114,7 @@
       "ticker": "CRYPTO",
       "nombre": "Cocos Crypto",
       "tipo": "manual",
-      "valor_ars": 282574.87,
+      "valor_ars": 227724.64,
       "bloque": "cripto"
     },
     {
@@ -150,28 +152,50 @@
       "yahoo": "UBER",
       "bloque": "cedear_accion",
       "ratio": 2
+    },
+    {
+      "ticker": "BRKB",
+      "nombre": "CEDEAR Berkshire Hathaway",
+      "tipo": "cedear",
+      "cantidad": 2,
+      "yahoo": "BRK-B",
+      "ratio": 21.89,
+      "bloque": "cedear_accion"
+    },
+    {
+      "ticker": "XLV",
+      "nombre": "CEDEAR ETF Salud (XLV)",
+      "tipo": "cedear",
+      "cantidad": 5,
+      "yahoo": "XLV",
+      "ratio": 28.92,
+      "bloque": "cedear_etf"
+    },
+    {
+      "ticker": "USD_LIBRE",
+      "nombre": "Dólares sin invertir en la cuenta",
+      "tipo": "efectivo_usd",
+      "cantidad_usd": 0,
+      "bloque": "renta_fija_usd",
+      "nota": "Actualizar con el saldo disponible en dólares de Cocos"
     }
   ],
   "modelo_objetivo": {
     "renta_fija_usd": [
-      0.35,
-      0.5
-    ],
-    "pesos": [
-      0.1,
-      0.2
+      0.45,
+      0.6
     ],
     "cedear_etf": [
-      0.12,
-      0.2
+      0.18,
+      0.28
     ],
     "cedear_accion": [
-      0.05,
-      0.12
+      0.08,
+      0.15
     ],
     "acciones_ar": [
       0.05,
-      0.1
+      0.12
     ],
     "cripto": [
       0.0,
@@ -181,6 +205,9 @@
   "reglas": {
     "max_posicion_individual": 0.1,
     "alerta_caida_diaria": -0.05,
-    "alerta_caida_desde_maximo": -0.2
-  }
+    "alerta_caida_desde_maximo": -0.2,
+    "max_ypf": 0.1,
+    "nota_modelo": "Porcentajes sobre la plata invertible (sin contar la reserva COCORMA)."
+  },
+  "aporte_mensual_ars": 200000
 }

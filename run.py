@@ -77,13 +77,17 @@ def valuar_cartera(cartera, mep, paneles, ccl=None):
                 valor = vcp * p["cantidad"] * (mep if p["fci"]["moneda"] == "USD" else 1)
                 f.update(vcp=info["vcp"], fecha_vcp=info["fecha"], rend_30d=info.get("rend_periodo"),
                          tea_aprox=info.get("tea_aprox"), moneda_fci=p["fci"]["moneda"], valor_ars=valor)
+            elif p["tipo"] == "efectivo_usd":
+                f.update(valor_ars=p.get("cantidad_usd", 0) * mep, nota=p.get("nota"))
             elif p["tipo"] == "manual":
                 f.update(valor_ars=p["valor_ars"], nota="valor manual: actualizar desde la app de Cocos")
         except Exception as e:  # noqa: BLE001
             ERRORES.append(f"valuar {p['ticker']}: {e}")
-        if not f.get("valor_ars"):
+        if not f.get("valor_ars") and p["tipo"] != "efectivo_usd":
             ERRORES.append(f"sin precio para {p['ticker']}: el total de la cartera queda subestimado")
         filas.append(f)
+    reserva = [f for f, p in zip(filas, cartera["posiciones"]) if p.get("excluir")]
+    filas = [f for f, p in zip(filas, cartera["posiciones"]) if not p.get("excluir")]
     total = sum(f.get("valor_ars") or 0 for f in filas)
     for f in filas:
         v = f.get("valor_ars") or 0
@@ -99,13 +103,18 @@ def valuar_cartera(cartera, mep, paneles, ccl=None):
         desvios[b] = {"actual": w, "min": mn, "max": mx, "estado": estado}
     var_dia_total = sum((f.get("var_dia") or 0) * f["peso"] for f in filas)
     return {"total_ars": total, "total_usd": total / mep, "mep": mep, "var_dia_estimada": var_dia_total,
+            "nota": "Total = plata invertible. La reserva (COCORMA, sueldo) NO se cuenta ni se analiza.",
+            "reserva_excluida_ars": sum(f.get("valor_ars") or 0 for f in reserva),
+            "aporte_mensual_ars": cartera.get("aporte_mensual_ars"),
             "posiciones": sorted(filas, key=lambda x: -x["peso"]), "bloques": bloques, "vs_modelo": desvios}
 
 
 def alertas(cart, tec, reglas):
     out = []
     for f in cart["posiciones"]:
-        if f["peso"] > reglas["max_posicion_individual"] and f["tipo"] not in ("fci",):
+        if f["ticker"] == "YPFD" and f["peso"] > reglas.get("max_ypf", 1):
+            out.append(f"YPF pesa {f['peso']:.1%} (> {reglas['max_ypf']:.0%}): no comprar más")
+        elif f["peso"] > reglas["max_posicion_individual"] and f["tipo"] not in ("fci", "efectivo_usd") and f["bloque"] != "cedear_etf":
             out.append(f"{f['ticker']} pesa {f['peso']:.1%} (> {reglas['max_posicion_individual']:.0%} máximo sugerido)")
         if f.get("var_dia") is not None and f["var_dia"] <= reglas["alerta_caida_diaria"]:
             out.append(f"{f['ticker']} cae {f['var_dia']:.1%} en el día")
