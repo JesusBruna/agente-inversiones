@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-09",
   "broker": "Cocos Capital",
   "perfil": "conservador-moderado",
   "moneda_referencia": "USD MEP",
@@ -172,12 +172,17 @@
       "bloque": "cedear_etf"
     },
     {
-      "ticker": "USD_LIBRE",
-      "nombre": "Dólares sin invertir en la cuenta",
-      "tipo": "efectivo_usd",
-      "cantidad_usd": 910,
+      "ticker": "COCOAHDA",
+      "nombre": "Cocos Ahorro Dólares (FCI renta fija USD, conservador)",
+      "tipo": "fci",
+      "cantidad": 835.36,
+      "fci": {
+        "categoria": "rentaFija",
+        "fondo": "Cocos Ahorro Dólares - Clase A",
+        "moneda": "USD"
+      },
       "bloque": "renta_fija_usd",
-      "nota": "Confirmado 04/12: USD 910 de rescates. Plan: dejarlos en Cocos Ahorro Dólares y usarlos en suscripciones primarias de ON en dólares cuando aparezcan."
+      "nota": "Suscripto 09/12 con los USD 910 de rescates (vale USD 915). Es la 'caja' en dólares para anotarse en licitaciones primarias de ON en USD cuando aparezcan."
     }
   ],
   "modelo_objetivo": {
