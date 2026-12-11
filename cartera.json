@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-11",
   "broker": "Cocos Capital",
   "perfil": "conservador-moderado",
   "moneda_referencia": "USD MEP",
@@ -8,7 +8,7 @@
       "ticker": "COCOUSDPA",
       "nombre": "Cocos Dólares Plus (FCI renta fija USD)",
       "tipo": "fci",
-      "cantidad": 3830.61,
+      "cantidad": 3353.2,
       "fci": {
         "categoria": "rentaFija",
         "fondo": "Cocos Dólares Plus - Clase A",
@@ -175,14 +175,14 @@
       "ticker": "COCOAHDA",
       "nombre": "Cocos Ahorro Dólares (FCI renta fija USD, conservador)",
       "tipo": "fci",
-      "cantidad": 835.36,
+      "cantidad": 1291.69,
       "fci": {
         "categoria": "rentaFija",
         "fondo": "Cocos Ahorro Dólares - Clase A",
         "moneda": "USD"
       },
       "bloque": "renta_fija_usd",
-      "nota": "Suscripto 09/12 con los USD 910 de rescates (vale USD 915). Es la 'caja' en dólares para anotarse en licitaciones primarias de ON en USD cuando aparezcan."
+      "nota": "09/12: USD 915 (rescates). 11/12: +USD 500 rescatados de Dólares Plus (iban a la licitación Oldelval Clase 8, que Cocos no ofrecía). Caja en dólares para licitaciones primarias de ON en USD."
     }
   ],
   "modelo_objetivo": {
