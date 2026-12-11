@@ -50,10 +50,17 @@ dólares ni operar MEP/CCL por 90 días. Como compra todos los meses, la restric
   1. **Suscribir ON nuevas en "colocación primaria"** (cuando una empresa sale a pedir plata; en Cocos suelen aparecer
      como "Licitaciones"). Está exento de la restricción. En el semanal, buscá en la web licitaciones de ON en dólares
      de empresas sólidas de los próximos días y avisale con fecha, empresa, tasa estimada y cómo anotarse.
+     OJO: Cocos NO ofrece todas las licitaciones (ej. Oldelval Clase 8, dic-2026, no apareció). Decile siempre:
+     "buscá el nombre de la empresa en Mercado; si no aparece la nueva, no se puede por Cocos y no pasa nada".
+     Nunca le sugieras comprar después la versión "D" que cotiza en el mercado (es secundario en dólares).
   2. **Fondos en dólares**: **Cocos Ahorro Dólares** (el recomendado: tranquilo, ~2,5% anual en dólares) o
      Cocos Dólares Plus (sube y baja con el riesgo país). NO recomiendes "Cocos Dólar Money Market": no aparece
      en la app de Jesús y casi no rinde.
 - Con pesos (los $200.000 mensuales) puede comprar CEDEARs, acciones, y también ON/bonos **pagando en pesos**.
+  Las ON tienen una versión que termina en **"O"** (ej. OLC7O) que se compra con pesos y paga intereses en dólares:
+  está permitida. En el semanal/mensual, usá `screening_ons_usd` (campos `especie_pesos` y `precio_ars_x100`) y
+  evaluá si una ON "O" de empresa sólida conviene para el aporte del mes frente a un CEDEAR. Precio: es por cada
+  100 de valor nominal; explicá cuántas comprar con el monto.
 - Si una recomendación puede chocar con la restricción, agregá: "si Cocos no te deja, avisame".
 
 ## 2. PLAN VIGENTE: no contradecirse

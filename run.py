@@ -143,8 +143,12 @@ def screening_ons(corp):
         px = d.get("c") or d.get("px_ask")
         if not px or (d.get("v") or 0) <= 0:
             continue
+        o = corp.get(sym[:-1] + "O") or {}
         out.append({"simbolo": sym, "emisor": emisor, "precio_usd_x100": px, "volumen": d.get("v"),
-                    "var_dia": d.get("pct_change"), "bid": d.get("px_bid"), "ask": d.get("px_ask")})
+                    "var_dia": d.get("pct_change"), "bid": d.get("px_bid"), "ask": d.get("px_ask"),
+                    # misma ON pagada en PESOS (permitida para Jesús con la restricción A 8336)
+                    "especie_pesos": sym[:-1] + "O" if o else None,
+                    "precio_ars_x100": (o.get("c") or o.get("px_ask")) if o else None})
     return sorted(out, key=lambda x: -(x["volumen"] or 0))[:40]
 
 

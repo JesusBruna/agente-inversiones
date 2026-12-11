@@ -34,6 +34,7 @@ EMISORES_ON = {
     "Telecom": ["TLC"], "Tecpetrol": ["TTC"], "Pluspetrol": ["PLC"], "Arcor": ["RCC"],
     "Genneia": ["GN4", "GNC"], "CGC": ["CP3", "CP2"], "Capex": ["CAC"], "IRSA": ["IRC"],
     "Banco Galicia": ["BYC", "BGC"], "John Deere": ["DEC"], "Toyota": ["TYC"],
+    "Oldelval": ["OLC"],
 }
 
 NOTICIAS_MACRO = [
