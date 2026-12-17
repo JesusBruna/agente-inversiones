@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-17",
   "broker": "Cocos Capital",
   "perfil": "conservador-moderado",
   "moneda_referencia": "USD MEP",
@@ -175,14 +175,22 @@
       "ticker": "COCOAHDA",
       "nombre": "Cocos Ahorro Dólares (FCI renta fija USD, conservador)",
       "tipo": "fci",
-      "cantidad": 1291.69,
+      "cantidad": 288.1,
       "fci": {
         "categoria": "rentaFija",
         "fondo": "Cocos Ahorro Dólares - Clase A",
         "moneda": "USD"
       },
       "bloque": "renta_fija_usd",
-      "nota": "09/12: USD 915 (rescates). 11/12: +USD 500 rescatados de Dólares Plus (iban a la licitación Oldelval Clase 8, que Cocos no ofrecía). Caja en dólares para licitaciones primarias de ON en USD."
+      "nota": "09/12: USD 915 (rescates). 11/12: +USD 500 rescatados de Dólares Plus (iban a la licitación Oldelval Clase 8, que Cocos no ofrecía). Caja en dólares para licitaciones primarias de ON en USD. 17/12: -USD 1.100 para la licitación de la ON Banco Voii Clase 1."
+    },
+    {
+      "ticker": "VOII_ON1",
+      "nombre": "ON Banco Voii Clase 1 (USD, tasa fija, vence 21/12/2027)",
+      "tipo": "efectivo_usd",
+      "cantidad_usd": 1100,
+      "bloque": "renta_fija_usd",
+      "nota": "Suscripta en licitación primaria 17/12/2026 por USD 1.100 (mínimo). TIR estimada 4-5%, intereses trimestrales, amortización bullet 21/12/2027. Calificación FIX A-(arg) emisor / A2(arg) ON. Valuada a valor nominal hasta que cotice; falta confirmar monto asignado y tasa de corte. Es del grupo Cocos (banco chico): no sumar más de este emisor."
     }
   ],
   "modelo_objetivo": {
