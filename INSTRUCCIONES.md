@@ -61,6 +61,8 @@ dólares ni operar MEP/CCL por 90 días. Como compra todos los meses, la restric
   está permitida. En el semanal/mensual, usá `screening_ons_usd` (campos `especie_pesos` y `precio_ars_x100`) y
   evaluá si una ON "O" de empresa sólida conviene para el aporte del mes frente a un CEDEAR. Precio: es por cada
   100 de valor nominal; explicá cuántas comprar con el monto.
+  OJO lámina mínima: varias ON piden mínimo USD 1.000 (ej. MGCRO de Pampa). Para montos chicos preferí ON con lámina
+  de USD 1 (ej. Tecpetrol) y decile que verifique el mínimo en la app antes de confirmar.
 - Si una recomendación puede chocar con la restricción, agregá: "si Cocos no te deja, avisame".
 
 ## 2. PLAN VIGENTE: no contradecirse
