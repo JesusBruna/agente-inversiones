@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "broker": "Cocos Capital",
   "perfil": "conservador-moderado",
   "moneda_referencia": "USD MEP",
@@ -34,7 +34,7 @@
       "ticker": "SPY",
       "nombre": "CEDEAR S&P 500",
       "tipo": "cedear",
-      "cantidad": 127,
+      "cantidad": 151,
       "yahoo": "SPY",
       "bloque": "cedear_etf",
       "ratio": 59.77
@@ -166,7 +166,7 @@
       "ticker": "XLV",
       "nombre": "CEDEAR ETF Salud (XLV)",
       "tipo": "cedear",
-      "cantidad": 5,
+      "cantidad": 23,
       "yahoo": "XLV",
       "ratio": 28.92,
       "bloque": "cedear_etf"
@@ -229,6 +229,6 @@
   },
   "plan_acordado": {
     "fecha": "2026-12-18",
-    "detalle": "Aguinaldo dic-2026 (monto a confirmar): 1) completar 18 XLV si faltan; 2) del resto, 50% ON Tecpetrol TTCAO (pagada en pesos; MGCRO descartada porque su mínimo es USD 1.000; alternativa si TTCAO también pide mínimo alto: Vista VSCVO); 3) 50% SPY. No comprar más YPF. Los informes deben respetar y dar seguimiento a este plan (preguntar si se ejecutó)."
+    "detalle": "Hecho 18/12: compró 18 XLV (~$195k) y 24 SPY (~$512k). Pendiente: la parte de ON en pesos. MGCRO, TTCAO y VSCVO piden lámina mínima USD 1.000 (~$1,65M). Plan: juntar el resto del aguinaldo + aportes en un fondo de pesos (NO en Cocos Rendimiento, que es la reserva) hasta llegar a ~$1,7M y ahí comprar 1.000 nominales de una ON sólida en pesos (especie O), verificando TIR. No comprar más YPF."
   }
 }
