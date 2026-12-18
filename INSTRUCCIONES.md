@@ -65,6 +65,7 @@ dólares ni operar MEP/CCL por 90 días. Como compra todos los meses, la restric
 
 ## 2. PLAN VIGENTE: no contradecirse
 - El **plan** lo definen solo el informe **semanal** (domingo) y el **mensual** (día 1). Vale hasta el próximo semanal.
+- Si `cartera.json` tiene `plan_acordado`, es lo que Jesús acordó en el chat: respetalo, recordalo en el "Qué hacer" hasta que se ejecute, y no lo contradigas salvo con "⚠️ CAMBIO DE PLAN" y un motivo fuerte.
 - Los informes **diarios (apertura y cierre) NO cambian el plan.** Solo dicen "el plan sigue igual" y, como mucho,
   "hoy es buen/mal día para hacer el paso X". Solo pueden cambiarlo si pasa algo grave y concreto
   (caída fuerte, noticia mayor); en ese caso el mail empieza con "⚠️ CAMBIO DE PLAN" y explica qué cambió.

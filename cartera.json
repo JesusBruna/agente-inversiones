@@ -226,5 +226,9 @@
   "restricciones": {
     "compra_dolar_oficial": true,
     "nota": "Jesús compra dólar oficial todos los meses. Por la Com. A 8336 del BCRA (sep-2025) firmó una DJ de no comprar títulos valores con liquidación en moneda extranjera ni operar MEP/CCL por 90 días. Entonces: CEDEARs y acciones solo en pesos; ON/bonos en el mercado secundario con dólares NO; sí puede: suscribir ON en colocación primaria en dólares (exenta), fondos en dólares (Cocos Ahorro Dólares / Dólares Plus), y ON/bonos pagando en pesos."
+  },
+  "plan_acordado": {
+    "fecha": "2026-12-18",
+    "detalle": "Aguinaldo dic-2026 (monto a confirmar): 1) completar 18 XLV si faltan; 2) del resto, 50% ON Pampa MGCRO (pagada en pesos, vence 2037, cupón 7,75% semestral, TIR ~8,5% USD); 3) 50% SPY. No comprar más YPF. Los informes deben respetar y dar seguimiento a este plan (preguntar si se ejecutó)."
   }
 }
